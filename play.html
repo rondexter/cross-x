@@ -89,13 +89,13 @@ const $=id=>document.getElementById(id);
 const GAME_URL='https://rondexter.github.io/cross-x/';
 const EPOCH=Date.UTC(2026,11,31); // Daily #1 = Dec 31, 2026 (UTC)
 const TAU=Math.PI*2;
-const ZONE0=0.24;          // starting sweet-spot half-length (fraction of rail half-length)
-const SHRINK=0.88;         // sweet spot keeps 88% per fusion
-const MIN_ZONE=0.055;
-const DEAD_FRAC=0.30;      // dead-center = both pulses within 30% of the sweet spot
-const BASE_SPEED=0.40;     // rail cycles per second at level 0
-const SPEEDUP=1.065;
-const SPEED_CAP=0.80;
+const ZONE0=0.33;          // starting sweet-spot half-length (fraction of rail half-length)
+const SHRINK=0.91;         // sweet spot keeps 91% per fusion
+const MIN_ZONE=0.065;
+const DEAD_FRAC=0.35;      // dead-center = both pulses within 35% of the sweet spot
+const BASE_SPEED=0.29;     // rail cycles per second at level 0
+const SPEEDUP=1.055;
+const SPEED_CAP=0.68;
 
 /* ---------- seeded RNG ---------- */
 function hashStr(s){let h=2166136261>>>0;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
